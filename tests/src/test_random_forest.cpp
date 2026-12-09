@@ -307,7 +307,7 @@ TEST_F(MethodRandomForestTest, type_method_parses_from_string)
   parameters.TypeMethod = std::string("RandomForestMethod");
   EXPECT_EQ(RandomForestMethod, (ETypeMethod)parameters.TypeMethod);
   parameters.TypeMethod = StandartMethod;
-  parameters.TypeMethod = std::string("3");
+  parameters.TypeMethod = std::string("4");
   EXPECT_EQ(RandomForestMethod, (ETypeMethod)parameters.TypeMethod);
   EXPECT_EQ("RandomForestMethod", (std::string)parameters.TypeMethod);
 }
